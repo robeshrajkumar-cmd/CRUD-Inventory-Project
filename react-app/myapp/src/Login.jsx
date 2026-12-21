@@ -11,7 +11,7 @@ function Login() {
     const navigate = useNavigate();
 
     function login() {
-        axios.post("http://localhost:3000/users/login", {
+        axios.post("https://crud-inventory-backend.onrender.com/users/login", {
             email: email,
             password: password
         })

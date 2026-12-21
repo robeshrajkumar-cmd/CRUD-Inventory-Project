@@ -1,5 +1,4 @@
 
-
 import { useState, useEffect } from "react";
 import axios from "axios";
 import {
@@ -16,7 +15,7 @@ function App() {
     const [message, setMessage] = useState("");
     const [search, setSearch] = useState("");
 
-    const url = "http://localhost:3000/products";
+    const url = "https://crud-inventory-backend.onrender.com/products";
 
     function showMessage(msg) {
         setMessage("");
@@ -110,7 +109,6 @@ function App() {
                 `}
             </style>
 
-            {/* SUCCESS NOTIFICATION */}
             {message && (
                 <div style={s.message}>
                     <span>✓</span>
@@ -118,7 +116,6 @@ function App() {
                 </div>
             )}
 
-            {/* SIDEBAR */}
             <div style={s.sidebar}>
                 <div style={s.logo}>
                     <Package size={28} color="white" />
@@ -153,7 +150,6 @@ function App() {
                 </div>
             </div>
 
-            {/* MAIN CONTENT */}
             <div style={s.main}>
 
                 <div style={s.topbar}>
@@ -168,7 +164,6 @@ function App() {
                     </div>
                 </div>
 
-                {/* SUMMARY CARDS */}
                 <div style={s.cards}>
 
                     <div style={s.card}>
@@ -201,7 +196,6 @@ function App() {
 
                 </div>
 
-                {/* FORM CARD */}
                 <div style={s.formCard}>
 
                     <div style={s.sectionHeader}>
@@ -271,7 +265,6 @@ function App() {
 
                 </div>
 
-                {/* TABLE CARD */}
                 <div style={s.tableCard}>
 
                     <div style={s.tableTop}>
@@ -331,9 +324,7 @@ function App() {
                                             </td>
 
                                             <td style={s.td}>
-                                                <span style={s.status}>
-                                                    Active
-                                                </span>
+                                                <span style={s.status}>Active</span>
                                             </td>
 
                                             <td style={s.td}>
@@ -780,3 +771,5 @@ const s = {
 };
 
 export default App;
+
+
