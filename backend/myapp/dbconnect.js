@@ -13,6 +13,6 @@ client.connect()
     console.log("MongoDB Connection Error:", err);
 });
 
-const db = client.db("school");
+const db = client.db("crudproject");
 
 module.exports = db;
